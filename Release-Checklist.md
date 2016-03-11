@@ -10,6 +10,7 @@
 - [ ] Check "known issues" from last release notes
 - [ ] Create RC branch
 - [ ] Write release notes
+- [ ] Update [release statistics](https://github.com/RIOT-OS/RIOT/wiki/release-statistics)
 
 Finally:
 - [ ] Create milestone for next release
