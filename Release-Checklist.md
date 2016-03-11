@@ -1,6 +1,6 @@
 # Things to do before releasing
 
-**PLEASE COPY THIS TEMLPATE INTO THE ISSUE TRACKER FOR EACH RELEASE**
+**PLEASE COPY THIS TEMPLATE INTO THE ISSUE TRACKER FOR EACH RELEASE**
 
 - [ ] Create release branch on the day of feature freeze
 - [ ] Update [RIOT Platforms](https://github.com/RIOT-OS/RIOT/wiki/RIOT-Platforms)
